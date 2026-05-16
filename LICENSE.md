@@ -1,4 +1,4 @@
-# 
+# Wave for PC | Wave for Windows updated Extension: recurring-billing & multi-currency-support is the best Wave for PC | Wave for Windows extension, featuring recurring-billing and
 
 
 
